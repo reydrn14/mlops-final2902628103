@@ -15,7 +15,7 @@ FEATURES = [
     "tool_wear_min"
 ]
 
-CONFIG = {'n_estimators': 50, 'max_depth': 2, 'random_state': 42}
+CONFIG = {'n_estimators': 50, 'max_depth': 10, 'random_state': 42}
 
 def load_data():
     df = pd.read_csv("data/ai4i2020.csv")
